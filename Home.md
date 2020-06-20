@@ -33,4 +33,6 @@ Create a DAX enabled file system such as XFS or EXT4 on the new persistent memor
 * $ sudo mkfs.ext4 /dev/ vg_pmem vol_pmem
 * $ sudo lsblk
 
-RESULTS: ~~~~~~~~~
+Result should look like this:
+
+![]https://github.com/Solutions-Guy/PMEM/blob/master/File%20System.PNG
