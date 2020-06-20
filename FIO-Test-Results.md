@@ -12,7 +12,7 @@ Random Read
 * READ: bw =6,162MB/s 
 * DETAIL: bw =5877MiB/s (6162MB/s), 5877MiB/s 5877MiB/s (6162MB/s-6162MB/s), io =4096MiB (4295MB), run=697 697msec
 
-Seq write
+Seq Write
 * WRITE: bw =1,174MB/s 
 * Detail: bw=1120MiB/s (1174MB/s), 1120MiB/s 1120MiB/s (1174MB/s-1174MB/s), io =4096MiB (4295MB), run=3657 3657msec
 
