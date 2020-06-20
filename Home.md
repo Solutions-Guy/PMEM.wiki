@@ -35,4 +35,4 @@ Create a DAX enabled file system such as XFS or EXT4 on the new persistent memor
 
 Result should look like this:
 
-![]https://github.com/Solutions-Guy/PMEM/blob/master/File%20System.PNG
+![](https://github.com/Solutions-Guy/PMEM/blob/master/File%20System.PNG)
